@@ -55,7 +55,7 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 | 15/12/2026 | 15:50 | 15:59 | Kanto RAKOTONDRASOA | 1 | la fonction liste_categories() | categorie.php, routes.php, config.php, schema.sql | la fonction liste_categories() | partiel |
 | 15/12/2026| 15:00 | 15:43 | Fifaliana RABEMANANJARA | 0 | Structure | repertoire cree: public, app, data, sql | structure | OK |
 | 15/12/2026 | 15:50 | 16:20 | Fifaliana RABEMANANJARA | 0 | Mettre les headers, footer et home dans des fichiers separes| views : fiche.php, home.php, layout.php | header et footer et home NOT OK | bloque |
-| 15/12/2026 | 16:10 | 16:32 | Kanto RAKOTONDRASOA |  | | | | |
+| 15/12/2026 | 16:10 | 16:32 | Kanto RAKOTONDRASOA | 0 | routeur| routeurs.php| ... | OK |
 | | | | | | | | | |
 | | | | | | | | | |
 | | | | | | | | | |
