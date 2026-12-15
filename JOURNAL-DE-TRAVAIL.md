@@ -12,10 +12,10 @@
 |---|---|
 | Promotion / groupe | P19/A|
 | Date du TD | 15 Decembre 2026|
-| Dépôt Git (URL) | https://github.com/Kanteerix/s3-examen-FLIGHT_git.git |
+| Dépôt Git (URL) | https://github.com/Kanteerix/s3_FLIGHT-ecommerce_git.git |
 | Branche rendue | `main` |
 | Dernier commit rendu (hash) | |
-| Lien vers le dépôt public ou accès donné à l'enseignant | https://github.com/Kanteerix/s3-examen-FLIGHT_git.git |
+| Lien vers le dépôt public ou accès donné à l'enseignant | https://github.com/Kanteerix/s3_FLIGHT-ecommerce_git.git |
 
 ### Membres du groupe
 
@@ -52,7 +52,7 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 | Date | Début | Fin | Auteur | Étape | Travail réalisé | Fichiers touchés | Commit(s) | Résultat (OK, partiel, bloqué) |
 |---|---|---|---|---|---|---|---|---|
 | *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1 | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK |
-| | | | | | | | | |
+| 15/12/2026 | 15:50 | 15:59 | Kanto RAKOTONDRASOA | 1 | | | | |
 | | | | | | | | | |
 | | | | | | | | | |
 
