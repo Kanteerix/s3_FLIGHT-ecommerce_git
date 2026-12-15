@@ -55,6 +55,16 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 | 15/12/2026 | 15:50 | 15:59 | Kanto RAKOTONDRASOA | 1 | la fonction liste_categories() | categorie.php, routes.php, config.php, schema.sql | la fonction liste_categories() | partiel |
 | 15/12/2026| 15:00 | 15:43 | Fifaliana RABEMANANJARA | 0 | Structure | repertoire cree: public, app, data, sql | structure | OK |
 | 15/12/2026 | 15:50 | 16:20 | Fifaliana RABEMANANJARA | 0 | Mettre les headers, footer et home dans des fichiers separes| views : fiche.php, home.php, layout.php | header et footer et home NOT OK | bloque |
+| 15/12/2026 | 16:10 | 16:32 | Kanto RAKOTONDRASOA |  | | | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | | | | | | | | |
 
 ---
 
@@ -88,6 +98,40 @@ Un bloc par prompt. Copier le modèle.
 - **Vérification :** comment la réponse a été testée (exécution, test dans le navigateur, lecture du code)
 - **Fichier(s) et commit concernés :**
 - **Explication personnelle :** expliquer en 2 phrases le fonctionnement du code obtenu, avec les mots de l'étudiant
+
+
+### Prompt n° 1
+
+- **Date et heure :** 16:29
+- **Auteur :** Kanto RAKOTONDRASOA
+- **Outil et modèle :** Gemini
+- **Étape concernée :** routeur
+- **Objectif visé :** Comprendre le routeur
+
+**Prompt envoyé :**
+
+```text
+// dans une route
+Flight::render('partials/header', ['categories' => $cats], 'header');
+Flight::render('partials/footer', [], 'footer');
+Flight::render('home', [], 'contenu');
+Flight::render('layout', ['titre' => 'Accueil']);
+
+Ou est-ce que je mets ca?
+```
+
+**Réponse de l'IA (résumé en 2 à 5 lignes) :**
+
+> Le placer das un fichier routeurs.php dans $router->get('/', function () {})
+.
+
+**Utilisation de la réponse :** `utilisée telle quelle` / `utilisée après modification` / `rejetée`
+
+- **Modifications faites par l'étudiant et raison :**
+- **Vérification :** comment la réponse a été testée (exécution, test dans le navigateur, lecture du code)
+- **Fichier(s) et commit concernés :**
+- **Explication personnelle :** expliquer en 2 phrases le fonctionnement du code obtenu, avec les mots de l'étudiant
+
 
 ### Prompt n° 2
 
