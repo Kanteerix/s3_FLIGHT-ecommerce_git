@@ -206,8 +206,9 @@ git shortlog -sne --all
 
 | Étape | Terminé (oui, partiel, non) | Reste à faire ou limites connues |
 |---|---|---|
-| 0 | | |
-| 1 | | |
+| 0 | partiel | • Écrire la fonction page() et vérifier que http://localhost:8000/ s'affiche avec le style
+complet.|
+| 1 | partiel | • Appeler cette fonction dans la fonction page() pour que le header reçoive toujours $categories. • Dans partials/header.php, générer les <li> du menu avec une boucle foreach. Chaque lien pointe vers /categorie/@id. Vérification : ajouter une 4e catégorie directement dans la base, puis recharger la page. Elle apparaît dans le menu sans modifier le code.|
 | 2 | | |
 | 3 | | |
 | 4 | | |
