@@ -52,7 +52,7 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 | Date | Début | Fin | Auteur | Étape | Travail réalisé | Fichiers touchés | Commit(s) | Résultat (OK, partiel, bloqué) |
 |---|---|---|---|---|---|---|---|---|
 | *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1 | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK |
-| 15/12/2026 | 15:50 | 15:59 | Kanto RAKOTONDRASOA | 1 | | | | |
+| 15/12/2026 | 15:50 | 15:59 | Kanto RAKOTONDRASOA | 1 | la fonction liste_categories() | categorie.php, routes.php, config.php, schema.sql | la fonction liste_categories() | partiel |
 | | | | | | | | | |
 | | | | | | | | | |
 
