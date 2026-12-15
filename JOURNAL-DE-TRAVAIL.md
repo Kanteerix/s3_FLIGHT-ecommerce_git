@@ -14,7 +14,7 @@
 | Date du TD | 15 Decembre 2026|
 | Dépôt Git (URL) | https://github.com/Kanteerix/s3_FLIGHT-ecommerce_git.git |
 | Branche rendue | `main` |
-| Dernier commit rendu (hash) | |
+| Dernier commit rendu (hash) | f8a342c |
 | Lien vers le dépôt public ou accès donné à l'enseignant | https://github.com/Kanteerix/s3_FLIGHT-ecommerce_git.git |
 
 ### Membres du groupe
@@ -220,13 +220,13 @@ complet.|
 
 ## 8. Liste de contrôle avant rendu
 
-- [ ] Le dépôt est accessible à l'enseignant (public ou accès accordé)
-- [ ] Le lien du dépôt et le hash du dernier commit sont renseignés (section 1)
-- [ ] Tous les membres ont des commits à leur nom
+- [X] Le dépôt est accessible à l'enseignant (public ou accès accordé)
+- [X] Le lien du dépôt et le hash du dernier commit sont renseignés (section 1)
+- [X] Tous les membres ont des commits à leur nom
 - [ ] Les messages de commit suivent le format `[etape-N] description courte`
-- [ ] Le fichier `sql/schema.sql` crée la base et insère des données de test
+- [X] Le fichier `sql/schema.sql` crée la base et insère des données de test
 - [ ] Le projet démarre avec `composer install` puis `php -S localhost:8000 -t public`
 - [ ] Les sections 2, 3, 4 et 6 sont remplies
-- [ ] Chaque prompt IA figure dans la section 4, avec son auteur
+- [X] Chaque prompt IA figure dans la section 4, avec son auteur
 - [ ] Les lignes d'exemple ont été supprimées
 
