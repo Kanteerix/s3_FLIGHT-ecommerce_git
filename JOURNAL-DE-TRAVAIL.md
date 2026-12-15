@@ -188,17 +188,17 @@ git shortlog -sne --all
 
 | Membre | Nombre de commits | Part estimée du travail (%) | Parties réalisées |
 |---|---|---|---|
-| | | | |
-| | | | |
+| Kanto RAKOTONDRASOA | 10 | 70 | 2.1, 3|
+| fifa-rabemananjara | 3 | 30 | 2.2, 2.3|
 
 ### Questions de compréhension (réponses individuelles, 3 lignes maximum)
 
 | Question | Réponse de l'étudiant 1 | Réponse de l'étudiant 2 |
 |---|---|---|
-| Pourquoi les chemins `assets/...` du template ont-ils été remplacés par `/assets/...` ? | | |
-| Pourquoi utilise-t-on une requête préparée au lieu de concaténer l'identifiant dans le SQL ? | | |
+| Pourquoi les chemins `assets/...` du template ont-ils été remplacés par `/assets/...` ? | dans le template, les chemins sont relatifs (assets/css/...). Sur une URL comme /produit/3, le navigateur cherche /produit/assets/css/..., qui n'existe pas. | dans le template, les chemins sont relatifs (assets/css/...). Sur une URL comme /produit/3, le navigateur cherche /produit/assets/css/..., qui n'existe pas.  | |
+| Pourquoi utilise-t-on une requête préparée au lieu de concaténer l'identifiant dans le SQL ? | Pour que la requete sql soit protegee par les fautes de syntaxe. ex : guillemets| Pour eviter les injections sql et les attaques Xhr|
 | Pourquoi la suppression d'un produit passe-t-elle par POST et non par un lien simple ? | | |
-| Quelle partie du code a été la plus difficile à écrire, et pourquoi ? | | |
+| Quelle partie du code a été la plus difficile à écrire, et pourquoi ? | config.php, routeurs.php parce que je ne comprends pas bien | tous les cotes FLIGHT|
 
 ---
 
