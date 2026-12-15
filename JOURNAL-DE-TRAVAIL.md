@@ -53,8 +53,8 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 |---|---|---|---|---|---|---|---|---|
 | *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1 | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK |
 | 15/12/2026 | 15:50 | 15:59 | Kanto RAKOTONDRASOA | 1 | la fonction liste_categories() | categorie.php, routes.php, config.php, schema.sql | la fonction liste_categories() | partiel |
-| | | | | | | | | |
-| | | | | | | | | |
+| 15/12/2026| 15:00 | 15:43 | Fifaliana RABEMANANJARA | 0 | Structure | repertoire cree: public, app, data, sql | structure | OK |
+| 15/12/2026 | 15:50 | 16:20 | Fifaliana RABEMANANJARA | 0 | Mettre les headers, footer et home dans des fichiers separes| views : fiche.php, home.php, layout.php | header et footer et home NOT OK | bloque |
 
 ---
 
